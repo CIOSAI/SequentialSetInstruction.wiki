@@ -19,6 +19,8 @@ There's also boolean `true` and `false` but it's only ever used in description s
 
 For example, `[true]` is a description set that's always true, setting no restriction on what the items can be, essential a set that has everything.
 
+This is just my personal convention but I added `$` to accepted identifier character because I use it to mean element in a description set. You can use any other name.
+
 # Calculation
 
 _Also see [Concept](Concept)_
