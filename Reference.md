@@ -149,3 +149,102 @@ ONLY WORKS ON BOOLEAN
 ```
 !false
 ```
+
+# Functions
+
+I do plan to add function definition but I haven't implemented that, so only built-ins for now.
+
+## `abs`
+
+DOESN'T WORK ON DESCRIPTION SET, OR A SET THAT HAS ANY NON-NUMBER
+
+```
+```
+
+## `comb`
+
+DOESN'T WORK ON DESCRIPTION SET
+
+Coercion : number to a set with just that number
+
+```
+```
+
+## `count`
+
+DOESN'T WORK ON DESCRIPTION SET
+
+Coercion : number to a set with just that number
+
+```
+```
+
+## `div`
+
+DOESN'T WORK ON DESCRIPTION SET, OR A SET THAT HAS ANY NON-NUMBER
+
+```
+```
+
+## `floor`
+
+DOESN'T WORK ON DESCRIPTION SET, OR A SET THAT HAS ANY NON-NUMBER
+
+```
+```
+
+## `max`
+
+DOESN'T WORK ON DESCRIPTION SET, OR A SET THAT HAS ANY NON-NUMBER, OR EMPTY SET
+
+```
+```
+
+## `min`
+
+DOESN'T WORK ON DESCRIPTION SET, OR A SET THAT HAS ANY NON-NUMBER, OR EMPTY SET
+
+```
+```
+
+## `mod`
+
+DOESN'T WORK ON DESCRIPTION SET, OR A SET THAT HAS ANY NON-NUMBER
+
+```
+```
+
+## `offset`
+
+DOESN'T WORK ON DESCRIPTION SET, OR A SET THAT HAS ANY NON-NUMBER
+
+```
+```
+
+## `pow`
+
+DOESN'T WORK ON DESCRIPTION SET, OR A SET THAT HAS ANY NON-NUMBER
+
+```
+```
+
+## `realize`
+
+Coercion : number to `[$==number]`, real set to `[$ in theSet]`
+
+```
+```
+
+## `scale`
+
+DOESN'T WORK ON DESCRIPTION SET, OR A SET THAT HAS ANY NON-NUMBER
+
+```
+```
+
+## `sum`
+
+DOESN'T WORK ON DESCRIPTION SET, OR A SET THAT HAS ANY NON-NUMBER
+
+```
+```
