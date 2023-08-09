@@ -161,6 +161,13 @@ DOESN'T WORK ON DESCRIPTION SET, OR A SET THAT HAS ANY NON-NUMBER
 ```
 ```
 
+## `collapse`
+
+DOESN'T WORK ON DESCRIPTION SET
+
+```
+```
+
 ## `comb`
 
 DOESN'T WORK ON DESCRIPTION SET
@@ -228,6 +235,11 @@ DOESN'T WORK ON DESCRIPTION SET, OR A SET THAT HAS ANY NON-NUMBER
 ```
 ```
 
+## `print`
+
+```
+```
+
 ## `realize`
 
 Coercion : number to `[$==number]`, real set to `[$ in theSet]`
@@ -245,6 +257,13 @@ DOESN'T WORK ON DESCRIPTION SET, OR A SET THAT HAS ANY NON-NUMBER
 ## `sum`
 
 DOESN'T WORK ON DESCRIPTION SET, OR A SET THAT HAS ANY NON-NUMBER
+
+```
+```
+
+## `text`
+
+ONLY WORKS ON SINGLE NUMBER
 
 ```
 ```
