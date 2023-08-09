@@ -23,16 +23,16 @@ Coercion : number to a set with just that number
 Coercion : number to a set with just that number, real set to `[$ in theSet]`
 
 ```
-[1, 2, 3] & [2, 3, 4]
+[1, 2, 3] | [2, 3, 4]
 # [1, 2, 3, 4]
 
-[2, 3, 4] & [1, 2, 3]
+[2, 3, 4] | [1, 2, 3]
 # [1, 2, 3, 4]
 
-[1, 2, 3] & [$->mod(2)==1]
+[1, 2, 3] | [$->mod(2)==1]
 # [($ in [1, 2, 3]) or ($->mod(2)==1)]
 
-[$->mod(2)==1] & [1, 2, 3]
+[$->mod(2)==1] | [1, 2, 3]
 # [($ in [1, 2, 3]) or ($->mod(2)==1)]
 ```
 
@@ -41,16 +41,16 @@ Coercion : number to a set with just that number, real set to `[$ in theSet]`
 Coercion : number to a set with just that number, real set to `[$ in theSet]`
 
 ```
-[1, 2, 3] & [2, 3, 4]
+[1, 2, 3] ^ [2, 3, 4]
 # [1, 4]
 
-[2, 3, 4] & [1, 2, 3]
+[2, 3, 4] ^ [1, 2, 3]
 # [1, 4]
 
-[1, 2, 3] & [$->mod(2)==1]
+[1, 2, 3] ^ [$->mod(2)==1]
 # [($ in [1, 2, 3]) xor ($->mod(2)==1)]
 
-[$->mod(2)==1] & [1, 2, 3]
+[$->mod(2)==1] ^ [1, 2, 3]
 # [($ in [1, 2, 3]) xor ($->mod(2)==1)]
 ```
 
@@ -59,16 +59,16 @@ Coercion : number to a set with just that number, real set to `[$ in theSet]`
 Coercion : number to a set with just that number, real set to `[$ in theSet]`
 
 ```
-[1, 2, 3] & [2, 3, 4]
+[1, 2, 3] - [2, 3, 4]
 # [1]
 
-[2, 3, 4] & [1, 2, 3]
+[2, 3, 4] - [1, 2, 3]
 # [4]
 
-[1, 2, 3] & [$->mod(2)==1]
+[1, 2, 3] - [$->mod(2)==1]
 # [($ in [1, 2, 3]) and !($->mod(2)==1)]
 
-[$->mod(2)==1] & [1, 2, 3]
+[$->mod(2)==1] - [1, 2, 3]
 # [($->mod(2)==1) and !($ in [1, 2, 3])]
 ```
 
