@@ -92,7 +92,7 @@ Some of these I genuinely have no idea what would happen if you were to use on d
 
 ## `< > <= >=` "lesser than, greater than, lesser than or equal to, greater than or equal to"
 
-### _ONLY WORKS ON TWO SINGLE NUMBERS_
+_ONLY WORKS ON TWO SINGLE NUMBERS_
 
 ```
 1 < 3
@@ -123,7 +123,7 @@ Left hand side must _NOT_ be a single number
 
 ## `and or xor` "and, or, exclusive or"
 
-### ONLY WORKS ON TWO BOOLEAN VALUES
+ONLY WORKS ON TWO BOOLEAN VALUES
 
 ```
 true and true
@@ -135,7 +135,7 @@ false xor true
 
 ## `-` "negative"
 
-### DOESN'T WORK ON DESCRIPTION SET, OR A SET THAT HAS ANY NON-NUMBER
+DOESN'T WORK ON DESCRIPTION SET, OR A SET THAT HAS ANY NON-NUMBER
 
 ```
 -1 == -1
@@ -144,7 +144,7 @@ false xor true
 
 ## `!` "negate"
 
-### ONLY WORKS ON BOOLEAN
+ONLY WORKS ON BOOLEAN
 
 ```
 !false
