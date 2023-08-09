@@ -16,7 +16,7 @@ Description set is the most outlandish of the three, it simply contains a statem
 For example, `[$>5]` is a set that contains everything greater than 5.
 If we get an intersection of this and a real set `[3, 4, 5, 6, 7, 8]`, we will get `[6, 7, 8]`.
 If it's with another description set though, `[$>5] & [$<=10]`, we get a description set that contains everything that fits both descriptions.
-You might've noticed, this is actually a real set `[6, 7, 8, 9, 10]`, but actually doesn't realized. I can't check if something can realize, without actually trying to realize it.
+You might've noticed, this is actually a real set `[6, 7, 8, 9, 10]`, but it actually doesn't realize. I can't check if something can realize, without actually trying to realize it.
 
 You can declare it in two ways, wrap up a statement in square brackets, and the first identifier will be the nickname for the items inside `[nickname ...]`.
 If the first token of the statement isn't an identifier, use `[nickname : ...]`. Then you can use the nickname in the statement later.
